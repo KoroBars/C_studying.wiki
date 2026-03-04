@@ -6,6 +6,7 @@
 * \dt
 * INSERT INTO shops (id, name, location) VALUES (1, 'Yerevan City', 'Armenia, Yerevan'), (2, 'Perekrestok', 'Russia, Moscow');
 * SELECT * FROM shops WHERE id = 10;
+* SELECT g.name, g.price, s.name shop_name FROM goods g JOIN shops s ON g.shop_id=s.id;
 # SELECT
 ## Базовый SELECT
 ```sql
