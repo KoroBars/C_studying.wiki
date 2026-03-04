@@ -1,3 +1,11 @@
+# COMMANDS
+* psql -h 127.0.0.1 -U postgres
+* CREATE DATABASE shop;
+* \c shop;
+* CREATE TABLE shops (id INT PRIMARY KEY, name VARCHAR(50), location VARCHAR(50));
+* \dt
+* INSERT INTO shops (id, name, location) VALUES (1, 'Yerevan City', 'Armenia, Yerevan'), (2, 'Perekrestok', 'Russia, Moscow');
+* SELECT * FROM shops WHERE id = 10;
 # SELECT
 ## Базовый SELECT
 ```sql
